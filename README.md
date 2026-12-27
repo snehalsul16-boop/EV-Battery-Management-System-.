@@ -67,3 +67,19 @@ Passive or active cell balancing circuits can be developed to maintain equal vol
 4. Advanced Battery Model
 
 A detailed Lithium-Ion battery equivalent circuit model can be added to study battery charging and discharging behaviour.
+## Project Images
+
+### Complete Simulink Model
+![Complete Model](Complete_Model.png)
+
+### Battery Dashboard
+![Dashboard](Dashboard.png)
+
+### Cell Imbalance
+![Cell Imbalance](Cell_Imbalance.png)
+
+### Fault Detection
+![Fault Detection](Fault_Detection.png)
+
+### SOC Graph
+![SOC Graph](SOC_Graph.png)
